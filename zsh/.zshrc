@@ -32,6 +32,8 @@ eval "$(atuin init zsh)" # Better shell history
 . ~/.zsh/aliases
 . ~/.zsh/prompt
 . ~/.zsh/tmux
+. ~/.zsh/functions/load-secrets
+. ~/.zsh/functions/load-tmux
 
 export EDITOR='vim'
 
